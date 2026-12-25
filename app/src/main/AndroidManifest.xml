@@ -55,12 +55,12 @@
 
     <application android:name="com.android.calendar.CalendarApplication"
         android:hardwareAccelerated="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/app_label"
         android:taskAffinity="${applicationId}.task"
         android:requiredAccountType="*"
         android:usesCleartextTraffic="false"
-        android:theme="@style/Theme.Etar">
+        android:theme="@style/Theme.Etar" tools:replace="android:icon">
 
         <activity
             android:name="com.android.calendar.AllInOneActivity"
